@@ -1,0 +1,13 @@
+allowBuilds:
+  esbuild: true
+  workerd: false
+permissions:
+  '@prisma/client':
+    build: false
+  '@prisma/engines':
+    build: false
+  '@prisma/orm-postgres':
+    skills: false
+  prisma:
+    build: false
+    skills: false
